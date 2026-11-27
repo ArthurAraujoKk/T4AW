@@ -1,0 +1,1259 @@
+[
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "page_view",
+    "timestamp": 1795807124682,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 0,
+    "dados": {
+      "titulo": "Assistência Técnica de Computadores | TechFix — Manutenção e Otimização"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "time_on_section",
+    "timestamp": 1795807124742,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 0,
+    "dados": {
+      "secao": "hero",
+      "duracao_s": 0
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "cta_click",
+    "timestamp": 1795807158566,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 0,
+    "dados": {
+      "track": "cta-hero-primario",
+      "texto": "Solicitar orçamento agora →",
+      "x": 423,
+      "y": 347
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807158567,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 0,
+    "dados": {
+      "x": 423,
+      "y": 347,
+      "scrollY": 0,
+      "seletor": "a.btn-primario"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "time_on_section",
+    "timestamp": 1795807158726,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 802.5,
+    "dados": {
+      "secao": "servicos",
+      "duracao_s": 34
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "scroll",
+    "timestamp": 1795807158776,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 1293.75,
+    "dados": {
+      "profundidade": 50
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "time_on_section",
+    "timestamp": 1795807158826,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 1567.5,
+    "dados": {
+      "secao": "conteudo",
+      "duracao_s": 0
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "scroll",
+    "timestamp": 1795807158976,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 1946.25,
+    "dados": {
+      "profundidade": 75
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807160840,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2097.5,
+    "dados": {
+      "x": 695,
+      "y": 352,
+      "scrollY": 2097.5,
+      "seletor": "input#nome"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807161710,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2097.5,
+    "dados": {
+      "x": 696,
+      "y": 355,
+      "scrollY": 2097.5,
+      "seletor": "input#nome"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807162254,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2097.5,
+    "dados": {
+      "x": 696,
+      "y": 355,
+      "scrollY": 2097.5,
+      "seletor": "input#nome"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807166989,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2097.5,
+    "dados": {
+      "x": 696,
+      "y": 355,
+      "scrollY": 2097.5,
+      "seletor": "input#nome"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "form_start",
+    "timestamp": 1795807167803,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2097.5,
+    "dados": {}
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807172860,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2097.5,
+    "dados": {
+      "x": 715,
+      "y": 425,
+      "scrollY": 2097.5,
+      "seletor": "input#email"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807186316,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2487.5,
+    "dados": {
+      "x": 741,
+      "y": 148,
+      "scrollY": 2487.5,
+      "seletor": "input#telefone"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807194582,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2487.5,
+    "dados": {
+      "x": 625,
+      "y": 132,
+      "scrollY": 2487.5,
+      "seletor": "input#telefone"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807199045,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2487.5,
+    "dados": {
+      "x": 647,
+      "y": 218,
+      "scrollY": 2487.5,
+      "seletor": "select#servico"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807208161,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2487.5,
+    "dados": {
+      "x": 593,
+      "y": 195,
+      "scrollY": 2487.5,
+      "seletor": "select#servico"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807208984,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2487.5,
+    "dados": {
+      "x": 725,
+      "y": 306,
+      "scrollY": 2487.5,
+      "seletor": "select#personaHint"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "persona_declared",
+    "timestamp": 1795807210612,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2487.5,
+    "dados": {
+      "persona": "estudante"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807210613,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2487.5,
+    "dados": {
+      "x": 593,
+      "y": 285,
+      "scrollY": 2487.5,
+      "seletor": "select#personaHint"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807211315,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2487.5,
+    "dados": {
+      "x": 730,
+      "y": 395,
+      "scrollY": 2487.5,
+      "seletor": "textarea#mensagem"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807214756,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2241.25,
+    "dados": {
+      "x": 715,
+      "y": 200,
+      "scrollY": 2241.25,
+      "seletor": "input#nome"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807226368,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2241.25,
+    "dados": {
+      "x": 766,
+      "y": 277,
+      "scrollY": 2241.25,
+      "seletor": "input#email"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807227447,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2241.25,
+    "dados": {
+      "x": 676,
+      "y": 286,
+      "scrollY": 2241.25,
+      "seletor": "input#email"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807236268,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2385,
+    "dados": {
+      "x": 843,
+      "y": 482,
+      "scrollY": 2385,
+      "seletor": "textarea#mensagem"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807245341,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2385,
+    "dados": {
+      "x": 686,
+      "y": 312,
+      "scrollY": 2385,
+      "seletor": "select#servico"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807247036,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2385,
+    "dados": {
+      "x": 593,
+      "y": 297,
+      "scrollY": 2385,
+      "seletor": "select#servico"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807247744,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2385,
+    "dados": {
+      "x": 653,
+      "y": 493,
+      "scrollY": 2385,
+      "seletor": "textarea#mensagem"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "cta_click",
+    "timestamp": 1795807269789,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2385,
+    "dados": {
+      "track": "form-submit",
+      "texto": "Solicitar orçamento agora →",
+      "x": 1021,
+      "y": 630
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807269790,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2385,
+    "dados": {
+      "x": 1021,
+      "y": 630,
+      "scrollY": 2385,
+      "seletor": "button.btn-primario"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "form_submit",
+    "timestamp": 1795807269792,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2385,
+    "dados": {
+      "nome_mascarado": "Nicolas ***",
+      "email_mascarado": "Ni***@gmail.com",
+      "telefone_mascarado": "(32) 9****-2727",
+      "servico": "Remoção de vírus",
+      "tamanho_mensagem": 31,
+      "persona_hint": "estudante",
+      "tem_mensagem": true
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807273990,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2276.25,
+    "dados": {
+      "x": 753,
+      "y": 166,
+      "scrollY": 2276.25,
+      "seletor": "input#nome"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807284261,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2276.25,
+    "dados": {
+      "x": 856,
+      "y": 266,
+      "scrollY": 2276.25,
+      "seletor": "input#email"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807291864,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2276.25,
+    "dados": {
+      "x": 806,
+      "y": 320,
+      "scrollY": 2276.25,
+      "seletor": "input#telefone"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807305022,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2276.25,
+    "dados": {
+      "x": 625,
+      "y": 355,
+      "scrollY": 2276.25,
+      "seletor": "input#telefone"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807305541,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2276.25,
+    "dados": {
+      "x": 631,
+      "y": 351,
+      "scrollY": 2276.25,
+      "seletor": "input#telefone"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807309964,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2276.25,
+    "dados": {
+      "x": 658,
+      "y": 355,
+      "scrollY": 2276.25,
+      "seletor": "input#telefone"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807311385,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2276.25,
+    "dados": {
+      "x": 666,
+      "y": 343,
+      "scrollY": 2276.25,
+      "seletor": "input#telefone"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807312252,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2276.25,
+    "dados": {
+      "x": 725,
+      "y": 366,
+      "scrollY": 2276.25,
+      "seletor": "form#formOrcamento"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807312821,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2276.25,
+    "dados": {
+      "x": 711,
+      "y": 401,
+      "scrollY": 2276.25,
+      "seletor": "div.campo"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807313427,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2276.25,
+    "dados": {
+      "x": 703,
+      "y": 462,
+      "scrollY": 2276.25,
+      "seletor": "form#formOrcamento"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807313753,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2276.25,
+    "dados": {
+      "x": 703,
+      "y": 462,
+      "scrollY": 2276.25,
+      "seletor": "form#formOrcamento"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807314202,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2276.25,
+    "dados": {
+      "x": 730,
+      "y": 426,
+      "scrollY": 2276.25,
+      "seletor": "select#servico"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807317779,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2276.25,
+    "dados": {
+      "x": 593,
+      "y": 406,
+      "scrollY": 2276.25,
+      "seletor": "select#servico"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807319684,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2278.75,
+    "dados": {
+      "x": 685,
+      "y": 517,
+      "scrollY": 2278.75,
+      "seletor": "select#personaHint"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "persona_declared",
+    "timestamp": 1795807321553,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2278.75,
+    "dados": {
+      "persona": "estudante"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807321554,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2278.75,
+    "dados": {
+      "x": 593,
+      "y": 494,
+      "scrollY": 2278.75,
+      "seletor": "select#personaHint"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807322612,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2278.75,
+    "dados": {
+      "x": 730,
+      "y": 487,
+      "scrollY": 2278.75,
+      "seletor": "label"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807322613,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2278.75,
+    "dados": {
+      "x": 730,
+      "y": 487,
+      "scrollY": 2278.75,
+      "seletor": "select#personaHint"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807324567,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2278.75,
+    "dados": {
+      "x": 528,
+      "y": 501,
+      "scrollY": 2278.75,
+      "seletor": "div.section-inner"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807325135,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2278.75,
+    "dados": {
+      "x": 677,
+      "y": 600,
+      "scrollY": 2278.75,
+      "seletor": "textarea#mensagem"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "cta_click",
+    "timestamp": 1795807356615,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2278.75,
+    "dados": {
+      "track": "form-submit",
+      "texto": "Solicitar orçamento agora →",
+      "x": 1031,
+      "y": 723
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807356616,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2278.75,
+    "dados": {
+      "x": 1031,
+      "y": 723,
+      "scrollY": 2278.75,
+      "seletor": "button.btn-primario"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "form_submit",
+    "timestamp": 1795807356617,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2278.75,
+    "dados": {
+      "nome_mascarado": "Camilly ***",
+      "email_mascarado": "ca***@gmail.com",
+      "telefone_mascarado": "(32) 9****-6969",
+      "servico": "Otimização de desempenho",
+      "tamanho_mensagem": 65,
+      "persona_hint": "estudante",
+      "tem_mensagem": true
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807358874,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2115,
+    "dados": {
+      "x": 685,
+      "y": 345,
+      "scrollY": 2115,
+      "seletor": "form#formOrcamento"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807359309,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2115,
+    "dados": {
+      "x": 686,
+      "y": 337,
+      "scrollY": 2115,
+      "seletor": "input#nome"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807365756,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2115,
+    "dados": {
+      "x": 780,
+      "y": 408,
+      "scrollY": 2115,
+      "seletor": "input#email"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807383364,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2115,
+    "dados": {
+      "x": 715,
+      "y": 498,
+      "scrollY": 2115,
+      "seletor": "input#telefone"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807413114,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2401.25,
+    "dados": {
+      "x": 735,
+      "y": 318,
+      "scrollY": 2401.25,
+      "seletor": "select#servico"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807417076,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2401.25,
+    "dados": {
+      "x": 593,
+      "y": 281,
+      "scrollY": 2401.25,
+      "seletor": "select#servico"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807418453,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2446.25,
+    "dados": {
+      "x": 716,
+      "y": 365,
+      "scrollY": 2446.25,
+      "seletor": "select#personaHint"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "persona_declared",
+    "timestamp": 1795807419564,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2446.25,
+    "dados": {
+      "persona": "estudante"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807419565,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2446.25,
+    "dados": {
+      "x": 593,
+      "y": 326,
+      "scrollY": 2446.25,
+      "seletor": "select#personaHint"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807420274,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2446.25,
+    "dados": {
+      "x": 740,
+      "y": 432,
+      "scrollY": 2446.25,
+      "seletor": "textarea#mensagem"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807420952,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2446.25,
+    "dados": {
+      "x": 738,
+      "y": 432,
+      "scrollY": 2446.25,
+      "seletor": "textarea#mensagem"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "cta_click",
+    "timestamp": 1795807442327,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2446.25,
+    "dados": {
+      "track": "form-submit",
+      "texto": "Solicitar orçamento agora →",
+      "x": 881,
+      "y": 571
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "click",
+    "timestamp": 1795807442328,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2446.25,
+    "dados": {
+      "x": 881,
+      "y": 571,
+      "scrollY": 2446.25,
+      "seletor": "button.btn-primario"
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "form_submit",
+    "timestamp": 1795807442330,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2446.25,
+    "dados": {
+      "nome_mascarado": "Nicolle ***",
+      "email_mascarado": "Ni***@gmail.com",
+      "telefone_mascarado": "(32) 9****-2767",
+      "servico": "Recuperação de dados",
+      "tamanho_mensagem": 29,
+      "persona_hint": "estudante",
+      "tem_mensagem": true
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "time_on_section",
+    "timestamp": 1795807443643,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 1835,
+    "dados": {
+      "secao": "contato",
+      "duracao_s": 285
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "time_on_section",
+    "timestamp": 1795807444409,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 1512.5,
+    "dados": {
+      "secao": "conteudo",
+      "duracao_s": 1
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "time_on_section",
+    "timestamp": 1795807445910,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 682.5,
+    "dados": {
+      "secao": "conteudo",
+      "duracao_s": 0
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "time_on_section",
+    "timestamp": 1795807445960,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 85,
+    "dados": {
+      "secao": "servicos",
+      "duracao_s": 0
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "time_on_section",
+    "timestamp": 1795807450311,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 281.25,
+    "dados": {
+      "secao": "hero",
+      "duracao_s": 4
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "time_on_section",
+    "timestamp": 1795807450743,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 1520,
+    "dados": {
+      "secao": "conteudo",
+      "duracao_s": 0
+    }
+  },
+  {
+    "sessao": "sess_1795807124681_0rjzki",
+    "tipo": "scroll",
+    "timestamp": 1795807451325,
+    "url": "https://almeida-cma.github.io/adm_web02/prototipo.html#contato",
+    "viewport": {
+      "w": 1707,
+      "h": 791
+    },
+    "scrollY": 2603.75,
+    "dados": {
+      "profundidade": 100
+    }
+  }
+]
